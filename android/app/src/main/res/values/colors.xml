@@ -1,0 +1,7 @@
+<resources>
+  <color name="splashscreen_background">#bc36ad</color>
+  <color name="iconBackground">#bc36ad</color>
+  <color name="colorPrimary">#023c69</color>
+  <color name="colorPrimaryDark">#bc36ad</color>
+  <color name="notification_icon_color">#bc36ad</color>
+</resources>
